@@ -44,3 +44,10 @@ http报文
 状态行:包含响应结果码,原因短语和Http版本  
 首部字段:一般有四种:通用首部、请求首部、响应首部和实体首部  
 其他 可能包含Cookie等  
+
+
+发送多种数据的多部分对象集合
+multipart/form-data
+在Web表单上传时使用
+multipart/byteranges
+状态码206(partial Content,部分内容) 相应报文包含了多个范围内容时使用(不太懂,没大用过,先标记)
