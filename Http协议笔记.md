@@ -28,12 +28,12 @@ Content-Type:text/html
 ```
 http是无状态的
 ### 2.Http方法
-GET:获取资源
-POST:传输实体主体
-PUT:传输文件(HTTP/1.1的PUT 方法自身不带验证机制,故一般不采用此方法)
-HEAD:获得报文首部 (与GET一致,只是不返回报文主题部分)
-DELETE:删除文件(与PUT相反的方法,但是同样不带验证机制,故一般不采用DELETE方法)
-OPTIONS:询问支持的方法
-TRACEL:追踪路径
-CONNECTL:要求用隧道协议连接代理
+1.GET:获取资源
+2.POST:传输实体主体
+3.PUT:传输文件(HTTP/1.1的PUT 方法自身不带验证机制,故一般不采用此方法)
+4.HEAD:获得报文首部 (与GET一致,只是不返回报文主题部分)
+5.DELETE:删除文件(与PUT相反的方法,但是同样不带验证机制,故一般不采用DELETE方法)
+6.OPTIONS:询问支持的方法
+7.TRACEL:追踪路径
+8.CONNECTL:要求用隧道协议连接代理
 使用格式如下: CONNECT 代理服务期名:端口号 HTTP版本
