@@ -1,0 +1,39 @@
+## http协议 ##
+### 1.报文格式 ###
+请求报文格式
+```
+方法 URI     协议版本
+GET /xxx/xxx HTTP/1.1   
+
+//请求首部
+HOST: xxx.xxx.xxx  
+Connection:keep-alive
+Content-Type:application/x-www-form-urlencoded
+Content-Lenght:1=16
+
+//内容实体
+name=mike&age=22
+```
+返回报文格式
+```
+协议版本  状态码  状态码原因短语
+HTTP/1.1 200 ok
+
+Date:Tue, 10 Jul 2012 06:50:15 GMT
+Content-Length:263
+Content-Type:text/html
+
+<html>
+...
+```
+http是无状态的
+### 2.Http方法
+GET:获取资源
+POST:传输实体主体
+PUT:传输文件(HTTP/1.1的PUT 方法自身不带验证机制,故一般不采用此方法)
+HEAD:获得报文首部 (与GET一致,只是不返回报文主题部分)
+DELETE:删除文件(与PUT相反的方法,但是同样不带验证机制,故一般不采用DELETE方法)
+OPTIONS:询问支持的方法
+TRACEL:追踪路径
+CONNECTL:要求用隧道协议连接代理
+使用格式如下: CONNECT 代理服务期名:端口号 HTTP版本
